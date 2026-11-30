@@ -4,7 +4,7 @@
 
 - [官网](https://wechatapilabs.com/zh/)
 - [接口文档](https://wechatapilabs.com/zh/docs/)
-- [English](https://wechatapilabs.com)
+- [English](https://wechatapilabs.com/)
 
 ## 开源仓库
 
